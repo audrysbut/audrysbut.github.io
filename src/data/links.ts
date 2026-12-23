@@ -8,6 +8,14 @@ export interface LinkItem {
 
 export const links: LinkItem[] = [
   {
+    title: 'HotMic',
+    url: 'https://audrysbut.github.io/hotmic/',
+    description:
+      'P2P squad voice chat. Create a channel, share a code or QR invite, talk. Full-mesh WebRTC audio over PeerJS — no server stores anything.',
+    emoji: '🔊',
+    tag: 'Chat',
+  },
+  {
     title: 'Guess the Words',
     url: 'https://audrysbut.github.io/guess-the-words/',
     description:
