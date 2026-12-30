@@ -8,6 +8,14 @@ export interface LinkItem {
 
 export const links: LinkItem[] = [
   {
+    title: 'Shopping Assistant',
+    url: 'https://audrysbut.github.io/shopping-assistant/',
+    description:
+      'Offline-first shopping list PWA. Local IndexedDB storage, share lists by QR/link, and sync between devices over WebRTC with no backend database.',
+    emoji: '🛒',
+    tag: 'App',
+  },
+  {
     title: 'HotMic',
     url: 'https://audrysbut.github.io/hotmic/',
     description:
