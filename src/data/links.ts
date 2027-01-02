@@ -32,14 +32,6 @@ export const links: LinkItem[] = [
     tag: 'Game',
   },
   {
-    title: 'Goods Sort',
-    url: 'https://audrysbut.github.io/goods-sort/',
-    description:
-      'Relaxing goods sorting puzzle. Match 3 identical items in a row to clear layers and win. Built with Bun, Preact, TypeScript and Vite.',
-    emoji: '📦',
-    tag: 'Puzzle',
-  },
-  {
     title: 'Tetris',
     url: 'https://audrysbut.github.io/tetris/',
     description:
@@ -69,12 +61,5 @@ export const links: LinkItem[] = [
     description: 'A small family-oriented web app.',
     emoji: '👨‍👩‍👧‍👦',
     tag: 'App',
-  },
-  {
-    title: 'Personality Tools',
-    url: 'https://audrysbut.github.io/personality/',
-    description: 'Personality-related tools and assessments.',
-    emoji: '🧩',
-    tag: 'Tools',
   },
 ]
